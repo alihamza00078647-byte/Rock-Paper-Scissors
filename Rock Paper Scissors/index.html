@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Party JS Package -->
+     <script src="https://cdn.jsdelivr.net/npm/party-js@latest/bundle/party.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/party-js@latest/bundle/party.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="">
+
+        <div class="hambarger">
+            <ul class="box">
+                <li>Home</li>
+                <li>Sound Setting</li>
+                <li>High Scores</li>
+                <li>About Us</li>
+                <li>Contacts</li>
+            </ul>
+        </div>
+        <header>
+            <div class="navbar">
+                <i class="bars icon fa-solid fa-bars"></i>
+                <h1>Rock Paper Scissors Game</h1>
+                <span class="day-icon-bg"><i class="change fa-solid fa-sun"></i></span>
+                <!-- <i class="fa-solid fa-moon"></i> -->
+            </div>
+        </header>
+        <main>
+            <h2 class="win">Winner Score : 10</h2>
+            <div class="image-container">
+                <img src="D:\My Code Base\JavaScript\Apna College JavaScript\Video 10\paper.png">
+                <img src="D:\My Code Base\JavaScript\Apna College JavaScript\Video 10\rock.png">
+                <img src="D:\My Code Base\JavaScript\Apna College JavaScript\Video 10\scissors.png">
+            </div>
+
+            <i class="trophy fa-solid fa-thumbs-down fa-beat" style="color: #FFD43B;"></i>
+            <!-- <img class="trophy" src=""> -->
+            <div class="score-box">
+                <div class="board">
+                    <h1>You</h1>
+                    <h1 class="user-score">0</h1>   
+                </div>
+                <div class="board">
+                    <h1>Computer</h1>
+                    <h1 class="comp-score">0</h1> 
+                </div>
+            </div>
+            <div class="results">
+                <h2 class="result">Results Will Show here!</h2>
+            </div>
+            <button class="reset">Reset</button>
+        </main>
+        </div>
+        <i class="cross-btn fa-solid fa-x"></i>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>

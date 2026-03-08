@@ -1,0 +1,306 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    min-height: 100vh;
+    width: 100%;
+    /* background-color: rgb(225, 225, 225); */
+    background-color: white;
+    transition: 0.5s linear;
+    display: flow-root;
+}
+
+.overlay{
+    min-height: 100vh;
+    width: 100%;
+    transition: 0.1s ease-in-out;
+    position: absolute;
+    inset: 0;
+    /* background-color: rgba(0, 0, 0, 0.8); */
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 2;
+    pointer-events: none;
+}
+
+
+/* Navbar Area of Game */
+
+.navbar{
+    height: 60px;
+    width: 100vw;
+    background-color: #291F1E;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 400px;
+    position: relative;
+}
+
+.navbar i{
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+
+.navbar span{
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.hambarger{
+    height: 100vh;
+    left : -250px;
+    transition: 1s;
+    transform: translateX(-100%);
+    background-color: #C4D6B0;
+    position: absolute;
+    z-index: 1;
+}
+
+.box{
+    height: 300px;
+    width: 100%;
+    /* border: 1px solid black; */
+    margin-top: 3.7rem;
+    font-size: 1.5rem;
+    flex-direction: column;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.box li{
+    list-style: none;
+    padding: 10px;
+    width: 250px;
+}
+
+.box li:hover{
+    cursor: pointer;
+    border-top: 1px solid grey;
+    border-bottom: 1px solid grey;
+}
+
+.box li:active{
+    background-color: #F64740;
+    color: white;
+}
+
+.bars{
+    transition: 1.1s;
+    z-index: 1;
+}
+
+@keyframes rotate{
+    0%{
+        transform: translateY(-10px);
+    }
+    40%{
+        transform: translateY(0px);
+    }
+    50% {
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.fa-sun{
+    transition: 0.5s;
+    color: gold;
+    animation: rotate 3s ease-in 0.1s 1 normal;
+}
+
+
+@keyframes jump{
+    0%{
+        transform: translateY(-10px);
+    }
+    15%{
+        transform: translateY(0px);
+    }
+
+    30%{
+        transform: translateY(-10px);
+    }
+
+    50%{
+        transform: translateY(0px);
+    }
+    75%{
+        transform: translateY(-10px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+.fa-moon{
+    transition: 0.5s;
+    color: silver;
+    animation: jump 1.5s linear 0.3s 1 normal;
+}
+
+.day-icon-bg{
+    transition: 0.5s;
+    background: linear-gradient(135deg, #F64740, #A3333D);
+    overflow: hidden;
+}
+
+.night-icon-bg{
+    transition: 0.5s;
+    background: linear-gradient(135deg, #1a3e8b , #001440);
+    overflow: hidden;
+}
+
+
+.hid{
+    transition: 1s;
+    transform: translateX(94%);
+}
+
+/* Main Area Of Game */
+
+.image-container{
+    height: 9rem;
+    widows: 70%;
+    /* border: 1px solid #291F1E; */
+    margin: 2rem auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 25px;
+}
+.win{
+    margin-top: 15px;
+    text-align: center;
+}
+.image-container img{
+    height: 8.5rem;
+    width: 8.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.image-container img:hover{
+    border: 7px solid #2E3532;
+    cursor: pointer;
+}
+
+.image-container img:active{
+    opacity: 0.7;
+}
+
+/* Score Styling */
+
+
+.score-box{
+    height: 8rem;
+    width: 25rem;
+    margin: 2rem auto;
+    /* border: 1px solid rgb(215, 177, 73); */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.board{
+    height: 90%;
+    width: 35%;
+    /* border: 1px solid brown; */
+    flex-direction: column;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.results{
+    height: 10%;
+    width: 100%;
+    /* border: 1px solid black; */
+    margin: 0.3rem auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.result{
+    
+    /* height: 4rem; */
+    /* width: 16rem; */
+    /* border: 1px solid beige; */
+    background-color: #477998;
+    margin: 0rem auto;
+    border-radius: 10px;
+    padding: 10px;
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+
+.reset{
+    display: block;
+    padding: 8px;
+    font-size: 1.4rem;
+    border: none;
+    border-radius: 7px;
+    background-color: black;
+    color: white;
+    margin: 1rem auto;
+    cursor: pointer;
+    box-shadow: 0px 2px 2px grey;
+    font-weight: 600;
+}
+.reset:active{
+    color: grey;
+    box-shadow: 0px 5px 5px grey;
+}
+
+
+.trophy{
+    top: 50%;
+    left: 44%;
+    position: absolute; 
+    z-index: 3;
+    font-size: 7rem;
+    visibility: hidden;
+}
+
+.cross-btn{
+    width: 3rem;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    font-size: 1.5rem;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 8%;
+    right: 8%;
+    z-index: 3;
+    visibility: hidden;
+}
+
+.cross-btn:hover{
+    cursor: pointer;
+}
+
+.cross-btn:active{
+    background-color: #291F1E;
+}
+
